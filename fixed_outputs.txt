@@ -1,0 +1,408 @@
+Input:
+for i in range(10 print(i))
+
+Fixed Output:
+
+### Task: Fix the bugs in the following Python code.
+
+### Example 1:
+Input:
+for i in range(10 print(i))
+Fixed:
+for i in range(10):
+    print(i)
+
+### Example 2:
+Input:
+if x = 5:
+    print(x)
+Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Example 3:
+Input:
+while True print('hi')
+Fixed:
+while True:
+    print('hi')
+
+### Example 4:
+Input:
+def add(a b):
+    return a+b
+Fixed:
+def add(a, b):
+    return a + b
+
+### Example 5:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+for i in range(10 print(i))
+### Fixed:
+for i in range(10):
+    print(i)
+
+### Now fix this one:
+for i in range(10):
+    print(i)
+    if i == 5:
+        print('hi')
+
+### Now fix this one:
+for i in range(10):
+    print(i)
+    if i == 5:
+        print('hi')
+
+### Now fix this one:
+for i in range(10):
+    print(i)
+    if i == 5:
+        print('hi')
+
+### Now fix this one:
+for i in range(10):
+    print(i)
+    if i == 5:
+        print
+
+--------------------------------------------------
+Input:
+if x = 5:
+    print(x)
+
+Fixed Output:
+
+### Task: Fix the bugs in the following Python code.
+
+### Example 1:
+Input:
+for i in range(10 print(i))
+Fixed:
+for i in range(10):
+    print(i)
+
+### Example 2:
+Input:
+if x = 5:
+    print(x)
+Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Example 3:
+Input:
+while True print('hi')
+Fixed:
+while True:
+    print('hi')
+
+### Example 4:
+Input:
+def add(a b):
+    return a+b
+Fixed:
+def add(a, b):
+    return a + b
+
+### Example 5:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+if x = 5:
+    print(x)
+### Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Now fix this one:
+if x = 5:
+    print(x)
+### Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Now fix this one:
+if x = 5:
+    print(x)
+### Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Now fix this one:
+if x = 5:
+    print(x)
+### Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Now fix this one:
+if x = 5:
+
+
+--------------------------------------------------
+Input:
+while True print('hi')
+
+Fixed Output:
+
+### Task: Fix the bugs in the following Python code.
+
+### Example 1:
+Input:
+for i in range(10 print(i))
+Fixed:
+for i in range(10):
+    print(i)
+
+### Example 2:
+Input:
+if x = 5:
+    print(x)
+Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Example 3:
+Input:
+while True print('hi')
+Fixed:
+while True:
+    print('hi')
+
+### Example 4:
+Input:
+def add(a b):
+    return a+b
+Fixed:
+def add(a, b):
+    return a + b
+
+### Example 5:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+while True print('hi')
+### Fixed:
+while True:
+    print('hi')
+
+### Example 6:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+while True print('hi')
+### Fixed:
+while True:
+    print('hi')
+
+### Example 7:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+while True print('hi')
+### Fixed:
+while True:
+    print('hi')
+
+### Example 8:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+while True print('hi')
+###
+
+--------------------------------------------------
+Input:
+def add(a b):
+    return a+b
+
+Fixed Output:
+
+### Task: Fix the bugs in the following Python code.
+
+### Example 1:
+Input:
+for i in range(10 print(i))
+Fixed:
+for i in range(10):
+    print(i)
+
+### Example 2:
+Input:
+if x = 5:
+    print(x)
+Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Example 3:
+Input:
+while True print('hi')
+Fixed:
+while True:
+    print('hi')
+
+### Example 4:
+Input:
+def add(a b):
+    return a+b
+Fixed:
+def add(a, b):
+    return a + b
+
+### Example 5:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+def add(a b):
+    return a+b
+### Fixed:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix this one:
+def add(a, b):
+    return a+b
+
+### Now fix
+
+--------------------------------------------------
+Input:
+print('Hello'
+
+Fixed Output:
+
+### Task: Fix the bugs in the following Python code.
+
+### Example 1:
+Input:
+for i in range(10 print(i))
+Fixed:
+for i in range(10):
+    print(i)
+
+### Example 2:
+Input:
+if x = 5:
+    print(x)
+Fixed:
+x = 5
+if x == 5:
+    print(x)
+
+### Example 3:
+Input:
+while True print('hi')
+Fixed:
+while True:
+    print('hi')
+
+### Example 4:
+Input:
+def add(a b):
+    return a+b
+Fixed:
+def add(a, b):
+    return a + b
+
+### Example 5:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+print('Hello'
+### Fixed:
+print('Hello')
+
+### Example 6:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+print('Hello'
+### Fixed:
+print('Hello')
+
+### Example 7:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+print('Hello'
+### Fixed:
+print('Hello')
+
+### Example 8:
+Input:
+print('Hello'
+Fixed:
+print('Hello')
+
+### Now fix this one:
+print('Hello'
+### Fixed:
+print('Hello')
+
+### Example 9:
+Input:
+print('Hello'
+
+--------------------------------------------------

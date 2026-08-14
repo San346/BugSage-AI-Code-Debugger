@@ -1,0 +1,8 @@
+streamlit
+streamlit-ace
+openai
+transformers
+torch
+pandas
+matplotlib
+pytest
