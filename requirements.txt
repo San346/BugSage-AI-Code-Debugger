@@ -1,8 +1,12 @@
-streamlit
-streamlit-ace
-openai
-transformers
+# Core Streamlit interface
+streamlit>=1.30
+
+# Compatibility with the legacy API calls currently used in llm_fixer.py
+openai>=0.27,<1.0
+
+# Optional local Hugging Face model support
+transformers>=4.30
 torch
-pandas
-matplotlib
-pytest
+
+# Optional: used by auto_test_runner.py when a tests/ directory is present
+pytest>=7.0
